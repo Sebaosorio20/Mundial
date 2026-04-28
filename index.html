@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>La lógica del gol en los Mundiales</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header class="hero" id="inicio">
+  <div class="hero-bg" id="heroBg"></div>
+  <div class="hero-overlay"></div>
+
+  <div class="hero-content">
+    <div class="hero-pill">
+      <span></span>
+      Storytelling con datos · 22 Mundiales · 2.720 goles
+    </div>
+
+    <h1>
+      La lógica del gol<br>
+      <em>en los Mundiales.</em>
+    </h1>
+
+    <p>
+      Los gráficos muestran que el gol mundialista se concentra en pocos países y que
+      algunas selecciones sostienen ese dominio durante décadas. Cuando el análisis
+      pasa del volumen al timing, la diferencia con el resto ya no es tan clara.
+    </p>
+
+    <div class="hero-stats">
+      <div>
+        <strong>2720</strong>
+        <span>Goles registrados</span>
+      </div>
+      <div>
+        <strong>80+</strong>
+        <span>Países goleadores</span>
+      </div>
+      <div>
+        <strong>22</strong>
+        <span>Ediciones analizadas</span>
+      </div>
+    </div>
+  </div>
+
+  <a href="#hipotesis" class="scroll-indicator">
+    <span>Deslizá</span>
+    <div class="scroll-line"></div>
+  </a>
+</header>
+
+<nav class="topbar">
+  <div class="container nav-inner">
+    <a href="#inicio" class="brand">El gol cambió de mapa y de reloj</a>
+
+    <div class="nav-links">
+      <a href="#hipotesis">Hipótesis</a>
+      <a href="#grafico1">Mapa</a>
+      <a href="#grafico2">Volumen</a>
+      <a href="#grafico3">Goleadores</a>
+      <a href="#grafico4">Confederaciones</a>
+      <a href="#grafico5">Períodos</a>
+      <a href="#grafico6">Descuento</a>
+      <a href="#grafico7">Heatmap</a>
+    </div>
+  </div>
+</nav>
+
+<main>
+
+  <section class="section" id="hipotesis">
+    <div class="container">
+      <div class="hypothesis-card">
+        <div class="section-label">Hipótesis</div>
+
+        <h2>
+          Las potencias golean más en cantidad, pero su “cuándo” se parece bastante al resto.
+        </h2>
+
+        <p>
+          El análisis muestra que la historia ofensiva del Mundial está claramente dominada por pocas selecciones.
+          Esa ventaja aparece en el mapa, en los rankings y en la continuidad de ciertos equipos a lo largo del tiempo.
+        </p>
+
+        <p>
+          Cuando el foco pasa al momento del partido en que llegan los goles, la lectura se vuelve más matizada.
+          Los gráficos temporales aportan información interesante, pero no permiten afirmar que las potencias tengan
+          una ventaja temporal tan distinta del resto.
+        </p>
+
+        <div class="hypothesis-grid">
+          <div>
+            <span>01</span>
+            <p>El gol se concentra geográficamente en pocas selecciones.</p>
+          </div>
+
+          <div>
+            <span>02</span>
+            <p>El dominio ofensivo se sostiene más por continuidad histórica que por timing.</p>
+          </div>
+
+          <div>
+            <span>03</span>
+            <p>Los cierres de partido ganan peso, pero no son exclusivos de las potencias.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section charts-section">
+    <div class="container">
+
+      <article class="chapter" id="grafico1">
+        <div class="chapter-text">
+          <div class="chapter-num">Capítulo 1 · Mapa</div>
+          <div class="chapter-topic">Geografía acumulada del gol</div>
+          <h3>El mapa global de los goles muestra un mundo desigual — pero hoy con más colores que nunca</h3>
+
+          <p>
+            El mapa deja ver un patrón claro: el gol mundialista no está distribuido de forma equitativa.
+            Un grupo reducido de selecciones concentra gran parte de los goles, aunque con el tiempo
+            aparecen nuevos países que empiezan a sumar participación.
+          </p>
+
+        </div>
+
+        <div class="chart-card">
+          <iframe class="chart-frame" src="https://public.flourish.studio/visualisation/28470013/embed" loading="lazy"></iframe>
+        </div>
+      </article>
+
+      <article class="chapter" id="grafico2">
+        <div class="chapter-text">
+          <div class="chapter-num">Capítulo 2 · Volumen</div>
+          <div class="chapter-topic">Ranking histórico</div>
+          <h3>Las selecciones más goleadoras también son las más constantes</h3>
+
+          <p>
+            El ranking confirma que las selecciones más goleadoras no son casos aislados.
+            Su presencia en los primeros puestos se repite a lo largo de distintas ediciones,
+            mostrando una consistencia ofensiva difícil de igualar.
+          </p>
+
+        </div>
+
+        <div class="chart-card">
+          <iframe class="chart-frame" src="https://public.flourish.studio/visualisation/28706252/embed" loading="lazy"></iframe>
+        </div>
+      </article>
+
+      <article class="chapter" id="grafico3">
+        <div class="chapter-text">
+          <div class="chapter-num">Capítulo 3 · Goleadores</div>
+          <div class="chapter-topic">Los nombres propios del gol</div>
+          <h3>El dominio ofensivo también se explica por figuras que marcaron época</h3>
+
+          <p>
+            Este gráfico muestra a los máximos goleadores de la historia de los Mundiales.
+            Permite pasar del análisis por países al impacto individual: detrás de las selecciones
+            más goleadoras también aparecen jugadores que concentraron una parte importante del gol.
+          </p>
+
+        </div>
+
+        <div class="chart-card">
+          <iframe class="chart-frame" src="https://public.flourish.studio/visualisation/28477977/embed" loading="lazy"></iframe>
+        </div>
+      </article>
+
+      <article class="chapter" id="grafico4">
+        <div class="chapter-text">
+          <div class="chapter-num">Capítulo 4 · Confederaciones</div>
+          <div class="chapter-topic">Diversificación a lo largo del tiempo</div>
+          <h3>UEFA pasó del 80% en 1934 al 52% en 2022; AFC y CAF triplicaron su participación</h3>
+
+          <p>
+            El gráfico muestra cómo se distribuyen los goles entre confederaciones en cada Mundial.
+            Mientras UEFA pierde protagonismo relativo, otras regiones como CAF y AFC aumentan
+            su participación, especialmente desde los años noventa.
+          </p>
+
+          <div class="finding">
+            <strong>Hallazgo:</strong> en los últimos cinco Mundiales, las confederaciones no europeas concentran cerca del 45% de los goles.
+          </div>
+        </div>
+
+        <div class="chart-card">
+          <iframe class="chart-frame tall" src="https://public.flourish.studio/visualisation/28698027/embed" loading="lazy"></iframe>
+        </div>
+      </article>
+
+      <article class="chapter" id="grafico5">
+        <div class="chapter-text">
+          <div class="chapter-num">Capítulo 5 · Períodos</div>
+          <div class="chapter-topic">Distribución del minuto del gol</div>
+          <h3>El gol se mudó al final: los 76–90 minutos pasaron del 18,6% al 23%</h3>
+
+          <p>
+            Comparar períodos permite ver un cambio claro en el comportamiento del gol.
+            Las primeras partes pierden peso, mientras que los minutos finales concentran
+            una mayor proporción de goles en el fútbol moderno.
+          </p>
+
+        </div>
+
+        <div class="chart-card">
+          <iframe class="chart-frame periodos" src="https://public.flourish.studio/visualisation/28703883/embed" loading="lazy"></iframe>
+        </div>
+      </article>
+
+      <article class="chapter" id="grafico6">
+        <div class="chapter-text">
+          <div class="chapter-num">Capítulo 6 · Descuento</div>
+          <div class="chapter-topic">El nacimiento de una franja</div>
+          <h3>El tiempo añadido pasó de 0 goles antes de 1990 a representar el 13% del torneo en Rusia 2018</h3>
+
+          <p>
+            El tiempo añadido prácticamente no existía en los primeros Mundiales,
+            pero desde los años noventa se convierte en una nueva zona de gol.
+            Su crecimiento refleja cambios en el juego, como mayor control del tiempo
+            y partidos más largos.
+          </p>
+
+        </div>
+
+        <div class="chart-card">
+          <iframe class="chart-frame" src="https://public.flourish.studio/visualisation/28704111/embed" loading="lazy"></iframe>
+        </div>
+      </article>
+
+      <article class="chapter" id="grafico7">
+        <div class="chapter-text">
+          <div class="chapter-num">Capítulo 7 · Heatmap</div>
+          <div class="chapter-topic">Cada equipo en franjas de tiempo</div>
+          <h3>Los cierres de partido ganan peso, pero no solo entre las potencias</h3>
+
+          <p>
+            El heatmap permite comparar cómo se distribuyen los goles dentro de cada equipo.
+            Se observa una tendencia general hacia los minutos finales, aunque este patrón
+            no es exclusivo de las selecciones más dominantes.
+          </p>
+
+        </div>
+
+        <div class="chart-card heatmap-card">
+          <div class="heatmap-inner">
+            <iframe class="chart-frame heatmap-frame" src="https://public.flourish.studio/visualisation/28706334/embed" loading="lazy"></iframe>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="closing" id="conclusion">
+    <div class="container">
+      <div class="closing-box">
+        <span>“</span>
+        <h2>
+          El Mundial dejó de ser un torneo <em>europeo</em> y de <em>primer tiempo</em>.
+          Cambió de mapa y de reloj — y todavía está cambiando.
+        </h2>
+
+        <p>
+          Siete gráficos para mostrar dos transformaciones simultáneas: la geografía del gol se democratizó y su tiempo
+          se desplazó hacia el final del partido. A la vez, los máximos goleadores muestran que ese dominio histórico
+          también se construyó a partir de figuras individuales capaces de marcar una época.
+        </p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container footer-inner">
+    <p>Datos: Mundiales 1930–2022 · Proyecto de Visualización de Datos</p>
+    <a href="#inicio">Volver al inicio</a>
+  </div>
+</footer>
+
+<script>
+  const heroBg = document.getElementById("heroBg");
+
+  function updateParallax(){
+    const scrollY = window.scrollY;
+    const move = Math.min(scrollY * 0.2, 150);
+    heroBg.style.transform = `translateY(${move}px) scale(1.08)`;
+  }
+
+  window.addEventListener("scroll", updateParallax);
+  updateParallax();
+</script>
+
+</body>
+</html>
